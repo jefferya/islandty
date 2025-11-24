@@ -19,10 +19,10 @@ src/islandty/staging/*
 !src/islandty/staging/README.txt
 
 # Source files
-src/images/Transcribed\ Video
-src/images/*
-src/islandora/object/*
-src/linked-agent
+#src/images/Transcribed\ Video
+# src/images/*
+# src/islandora/object/*
+# src/linked-agent
 
 # Compiled XSLT transforms
 *.sef.json

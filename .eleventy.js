@@ -169,6 +169,9 @@ module.exports = async eleventyConfig => {
     dataTemplateEngine: 'njk',
     htmlTemplateEngine: 'njk',
     pathPrefix: process.env.pathPrefix,
+    serverOptions: {
+      host: process.env.host
+    },
     dir: {
       input: 'src',
       output: process.env.outputDir || 'web'

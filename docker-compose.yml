@@ -8,11 +8,24 @@ services:
       - 8080:8080
     working_dir: /islandty
     volumes:
-      - ../islandora_demo_objects:/islandty/islandora_demo_objects
+      #- ../islandora_demo_objects:/islandty/islandora_demo_objects
+      # Demo islandora
+      #- ../islandty_cwrc_demo:/islandty/islandora_demo_objects
+      # Demo tpatt
+      - ../islandty_cwrc_demo:/islandty/islandty_cwrc_demo
       - ./config:/islandty/config
       - ./src:/islandty/src
       - ./scripts:/islandty/scripts
       - ./web:/islandty/web
     environment:
-      inputMediaPath: ./islandora_demo_objects
-      dataFileName: ./islandora_demo_objects/create_islandora_objects.csv
+      #inputMediaPath: ./islandora_demo_objects
+      # Demo Islandora
+      #inputMediaPath: ./islandora_demo_objects/export_files_sandbox
+      # Demo tpatt
+      inputMediaPath: ./islandty_cwrc_demo/tpatt/export_files_2025-10-23_group_11_tpatt/islandora_object/
+      #dataFileName: ./islandora_demo_objects/create_islandora_objects.csv
+      # Demo Islandora
+      #dataFileName: ./islandora_demo_objects/output.csv
+      # Demo tpatt
+      dataFileName: ./islandty_cwrc_demo/tpatt/output_data/2025-10-23_group_11_tpatt.islandora_object.output.csv 
+
