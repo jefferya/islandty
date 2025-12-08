@@ -1,7 +1,13 @@
 services:
   islandty:
     image: islandty:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # To build static site
     command: sh -c "npm start"
+    # To run without rebuilding
+    command: sh -c "npm run serve-production"
     stdin_open: true # docker run -i
     tty: true        # docker run -t
     ports:
